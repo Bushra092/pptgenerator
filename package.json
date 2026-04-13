@@ -1,0 +1,20 @@
+{
+  "name": "scienceppt",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "pdfjs-dist": "^5.6.205",
+    "pptxgenjs": "^4.0.1"
+  },
+  "type": "module"
+}
